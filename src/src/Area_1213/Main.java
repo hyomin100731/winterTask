@@ -14,3 +14,4 @@ public class Main {
         rect.printResult(12,5);
     }
 }
+
